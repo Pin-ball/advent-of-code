@@ -1,0 +1,21 @@
+{
+  "started": null,
+  "part1": {
+    "sample": "21",
+    "answer": "1490",
+    "wrong": [],
+    "solved": null,
+    "verified": {
+      "ts": true
+    }
+  },
+  "part2": {
+    "sample": "40",
+    "answer": "3806264447357",
+    "wrong": [],
+    "solved": null,
+    "verified": {
+      "ts": true
+    }
+  }
+}

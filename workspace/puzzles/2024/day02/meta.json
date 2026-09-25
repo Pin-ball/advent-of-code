@@ -1,0 +1,19 @@
+{
+  "started": null,
+  "part1": {
+    "sample": "2",
+    "answer": "359",
+    "wrong": [],
+    "solved": null,
+    "verified": {
+      "py": true
+    }
+  },
+  "part2": {
+    "sample": "4",
+    "answer": null,
+    "wrong": [],
+    "solved": null,
+    "verified": {}
+  }
+}
