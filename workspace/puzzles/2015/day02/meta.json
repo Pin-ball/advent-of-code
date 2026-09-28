@@ -1,0 +1,38 @@
+{
+  "started": "2026-09-25T19:16:19.222Z",
+  "part1": {
+    "sample": null,
+    "answer": "1586300",
+    "wrong": [
+      {
+        "answer": "1497583",
+        "hint": null,
+        "at": null
+      }
+    ],
+    "solved": "2026-09-25T19:28:44.574Z",
+    "verified": {
+      "ts": true
+    }
+  },
+  "part2": {
+    "sample": null,
+    "answer": "3737498",
+    "wrong": [
+      {
+        "answer": "3698523",
+        "hint": null,
+        "at": null
+      },
+      {
+        "answer": "3729467",
+        "hint": null,
+        "at": null
+      }
+    ],
+    "solved": "2026-09-25T19:39:20.780Z",
+    "verified": {
+      "ts": true
+    }
+  }
+}

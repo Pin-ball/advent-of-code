@@ -1,0 +1,21 @@
+{
+  "started": "2026-09-27T10:16:17.571Z",
+  "part1": {
+    "sample": null,
+    "answer": "569999",
+    "wrong": [{ "answer": "568658", "hint": null, "at": null }],
+    "solved": "2026-09-27T12:19:06.102Z",
+    "verified": {
+      "ts": true
+    }
+  },
+  "part2": {
+    "sample": null,
+    "answer": "17836115",
+    "wrong": [],
+    "solved": "2026-09-27T12:37:02.603Z",
+    "verified": {
+      "ts": true
+    }
+  }
+}
