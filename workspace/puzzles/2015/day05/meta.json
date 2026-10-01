@@ -13,9 +13,21 @@
     "sample": null,
     "answer": "51",
     "wrong": [
-      { "answer": "21", "hint": null, "at": null },
-      { "answer": "2", "hint": null, "at": null },
-      { "answer": "3", "hint": null, "at": null }
+      {
+        "answer": "21",
+        "hint": null,
+        "at": null
+      },
+      {
+        "answer": "2",
+        "hint": null,
+        "at": null
+      },
+      {
+        "answer": "3",
+        "hint": null,
+        "at": null
+      }
     ],
     "solved": "2026-09-27T10:14:53.138Z",
     "verified": {

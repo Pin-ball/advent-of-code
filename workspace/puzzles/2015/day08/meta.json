@@ -4,8 +4,16 @@
     "sample": 12,
     "answer": "1333",
     "wrong": [
-      { "answer": "1229", "hint": null, "at": null },
-      { "answer": "1342", "hint": null, "at": null }
+      {
+        "answer": "1229",
+        "hint": null,
+        "at": null
+      },
+      {
+        "answer": "1342",
+        "hint": null,
+        "at": null
+      }
     ],
     "solved": "2026-09-27T17:15:08.603Z",
     "verified": {

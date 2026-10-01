@@ -3,7 +3,13 @@
   "part1": {
     "sample": null,
     "answer": "569999",
-    "wrong": [{ "answer": "568658", "hint": null, "at": null }],
+    "wrong": [
+      {
+        "answer": "568658",
+        "hint": null,
+        "at": null
+      }
+    ],
     "solved": "2026-09-27T12:19:06.102Z",
     "verified": {
       "ts": true

@@ -4,8 +4,16 @@
     "sample": "609043",
     "answer": "254575",
     "wrong": [
-      { "answer": "451059", "hint": null, "at": null },
-      { "answer": "1006653", "hint": null, "at": null }
+      {
+        "answer": "451059",
+        "hint": null,
+        "at": null
+      },
+      {
+        "answer": "1006653",
+        "hint": null,
+        "at": null
+      }
     ],
     "solved": "2026-09-26T16:48:34.219Z",
     "verified": {

@@ -2,16 +2,26 @@
   "started": "2026-09-27T17:27:37.715Z",
   "part1": {
     "sample": 605,
-    "answer": null,
-    "wrong": [{ "answer": "93", "hint": null, "at": null }],
-    "solved": null,
-    "verified": {}
+    "answer": "117",
+    "wrong": [
+      {
+        "answer": "93",
+        "hint": null,
+        "at": null
+      }
+    ],
+    "solved": "2026-10-01T11:35:54.324Z",
+    "verified": {
+      "ts": true
+    }
   },
   "part2": {
-    "sample": null,
-    "answer": null,
+    "sample": 982,
+    "answer": "909",
     "wrong": [],
-    "solved": null,
-    "verified": {}
+    "solved": "2026-10-01T11:48:38.207Z",
+    "verified": {
+      "ts": true
+    }
   }
 }
