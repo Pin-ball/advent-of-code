@@ -1,0 +1,21 @@
+{
+  "started": "2026-12-02T12:11:22.578Z",
+  "part1": {
+    "sample": "16",
+    "answer": "3577",
+    "wrong": [],
+    "solved": "2026-12-02T12:37:54.641Z",
+    "verified": {
+      "ts": true
+    }
+  },
+  "part2": {
+    "sample": "32",
+    "answer": "5947",
+    "wrong": [],
+    "solved": "2026-12-02T13:06:58.648Z",
+    "verified": {
+      "ts": true
+    }
+  }
+}

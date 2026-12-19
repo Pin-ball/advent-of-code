@@ -8,8 +8,7 @@ const process = (input: string, loops: number): number => {
 
   // Loops x times over the input numbers
   for (let i = 0; i < loops; i++) {
-    const streaks: Streaks = [];
-
+    const newNumbers: Streak = [];
     let target: number = 0;
     let count: number = 0;
 
@@ -26,24 +25,16 @@ const process = (input: string, loops: number): number => {
           break;
 
         default:
-          streaks.push(Array(count).fill(target));
+          newNumbers.push(count, target);
           target = n;
           count = 1;
           break;
       }
     });
 
-    streaks.push(Array(count).fill(target));
-
-    const newNumbers = streaks.reduce<Streak>((acc, steak) => {
-      acc.push(steak.length, steak[0]);
-      return acc;
-    }, []);
-
+    newNumbers.push(count, target);
     numbers = newNumbers;
   }
-
-  console.log(numbers);
 
   return numbers.length;
 };
